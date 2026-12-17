@@ -1,0 +1,23 @@
+{
+  "name": "search-console",
+  "description": "Read a site's Google Search Console through SEOmator: explain a traffic drop, find queries close to page one, check indexing, and tell whether a change worked.",
+  "version": "0.1.0",
+  "author": {
+    "name": "SEOmator",
+    "url": "https://seomator.com"
+  },
+  "homepage": "https://github.com/seo-skills/search-console-skill",
+  "repository": "https://github.com/seo-skills/search-console-skill",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "google-search-console",
+    "gsc",
+    "traffic-drop",
+    "indexing",
+    "mcp"
+  ],
+  "skills": [
+    "./skills/search-console"
+  ]
+}
